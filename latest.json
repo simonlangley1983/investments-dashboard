@@ -1,5 +1,5 @@
 {
-  "as_of_utc": "2026-11-28T12:37:10Z",
+  "as_of_utc": "2026-11-28T20:41:07Z",
   "as_of_uk_date": "2026-11-28",
   "portfolio_A": {
     "key": "portfolio_A",
@@ -225,17 +225,17 @@
         "ticker": "ARM.US",
         "qty": 1232.61471426,
         "currency": "USD",
-        "price": 171.55,
+        "price": 171.57,
         "fx_to_gbp": 0.76341705,
-        "value_gbp": 161428.39,
+        "value_gbp": 161447.21,
         "type": "asset",
-        "change_price_vs_prev": 0.0,
-        "change_value_gbp_vs_prev": 0.0,
-        "change_pct_vs_prev": 0.0,
-        "price_direction": "flat",
+        "change_price_vs_prev": 0.02,
+        "change_value_gbp_vs_prev": 18.82,
+        "change_pct_vs_prev": 0.0117,
+        "price_direction": "up",
         "inception_value_gbp": 100000.0,
-        "total_change_gbp_since_start": 61428.39,
-        "total_change_pct_since_start": 61.4284,
+        "total_change_gbp_since_start": 61447.21,
+        "total_change_pct_since_start": 61.4472,
         "total_direction": "up"
       },
       {
@@ -409,12 +409,12 @@
         "total_direction": "down"
       }
     ],
-    "total_value_gbp": 1122999.02,
+    "total_value_gbp": 1123017.84,
     "inception_value_gbp": 1000000.0,
-    "total_change_gbp_since_start": 122999.02,
-    "total_change_pct_since_start": 12.2999,
+    "total_change_gbp_since_start": 123017.84,
+    "total_change_pct_since_start": 12.3018,
     "total_direction": "up",
-    "change_gbp_vs_prev": 0.0
+    "change_gbp_vs_prev": 18.82
   },
   "portfolio_C": {
     "key": "portfolio_C",
@@ -441,17 +441,17 @@
         "ticker": "EWJV.US",
         "qty": 8292.77699007,
         "currency": "USD",
-        "price": 45.701,
+        "price": 45.79,
         "fx_to_gbp": 0.76341705,
-        "value_gbp": 289326.06,
+        "value_gbp": 289889.5,
         "type": "asset",
-        "change_price_vs_prev": 0.0,
-        "change_value_gbp_vs_prev": 0.0,
-        "change_pct_vs_prev": 0.0,
-        "price_direction": "flat",
+        "change_price_vs_prev": 0.089,
+        "change_value_gbp_vs_prev": 563.44,
+        "change_pct_vs_prev": 0.1947,
+        "price_direction": "up",
         "inception_value_gbp": 249163.01,
-        "total_change_gbp_since_start": 40163.05,
-        "total_change_pct_since_start": 16.1192,
+        "total_change_gbp_since_start": 40726.49,
+        "total_change_pct_since_start": 16.3453,
         "total_direction": "up"
       },
       {
@@ -557,12 +557,12 @@
         "total_direction": "up"
       }
     ],
-    "total_value_gbp": 1082649.8,
+    "total_value_gbp": 1083213.25,
     "inception_value_gbp": 1000000.0,
-    "total_change_gbp_since_start": 82649.8,
-    "total_change_pct_since_start": 8.265,
+    "total_change_gbp_since_start": 83213.25,
+    "total_change_pct_since_start": 8.3213,
     "total_direction": "up",
-    "change_gbp_vs_prev": 0.0
+    "change_gbp_vs_prev": 563.45
   },
   "benchmarks": {
     "sp500": {
