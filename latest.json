@@ -1,6 +1,6 @@
 {
-  "as_of_utc": "2026-11-28T20:41:07Z",
-  "as_of_uk_date": "2026-11-28",
+  "as_of_utc": "2026-11-29T01:47:37Z",
+  "as_of_uk_date": "2026-11-29",
   "portfolio_A": {
     "key": "portfolio_A",
     "name": "Portfolio A \u2014 High-Conviction Growth",
@@ -229,10 +229,10 @@
         "fx_to_gbp": 0.76341705,
         "value_gbp": 161447.21,
         "type": "asset",
-        "change_price_vs_prev": 0.02,
-        "change_value_gbp_vs_prev": 18.82,
-        "change_pct_vs_prev": 0.0117,
-        "price_direction": "up",
+        "change_price_vs_prev": 0.0,
+        "change_value_gbp_vs_prev": 0.0,
+        "change_pct_vs_prev": 0.0,
+        "price_direction": "flat",
         "inception_value_gbp": 100000.0,
         "total_change_gbp_since_start": 61447.21,
         "total_change_pct_since_start": 61.4472,
@@ -414,7 +414,7 @@
     "total_change_gbp_since_start": 123017.84,
     "total_change_pct_since_start": 12.3018,
     "total_direction": "up",
-    "change_gbp_vs_prev": 18.82
+    "change_gbp_vs_prev": 0.0
   },
   "portfolio_C": {
     "key": "portfolio_C",
@@ -445,10 +445,10 @@
         "fx_to_gbp": 0.76341705,
         "value_gbp": 289889.5,
         "type": "asset",
-        "change_price_vs_prev": 0.089,
-        "change_value_gbp_vs_prev": 563.44,
-        "change_pct_vs_prev": 0.1947,
-        "price_direction": "up",
+        "change_price_vs_prev": 0.0,
+        "change_value_gbp_vs_prev": 0.0,
+        "change_pct_vs_prev": 0.0,
+        "price_direction": "flat",
         "inception_value_gbp": 249163.01,
         "total_change_gbp_since_start": 40726.49,
         "total_change_pct_since_start": 16.3453,
@@ -562,7 +562,7 @@
     "total_change_gbp_since_start": 83213.25,
     "total_change_pct_since_start": 8.3213,
     "total_direction": "up",
-    "change_gbp_vs_prev": 563.45
+    "change_gbp_vs_prev": 0.0
   },
   "benchmarks": {
     "sp500": {
