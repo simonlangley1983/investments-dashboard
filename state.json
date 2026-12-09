@@ -31,167 +31,167 @@
       "MSTR.US": 266.0160205647834
     }
   },
-  "last_run_utc": "2026-12-09T01:34:47Z",
+  "last_run_utc": "2026-12-09T14:02:10Z",
   "price_cache": {
     "NVDA.US": {
       "price": 129.86,
-      "updated_at": "2026-12-09T01:34:47Z",
+      "updated_at": "2026-12-09T14:02:10Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "NVDA"
     },
     "MSFT.US": {
       "price": 476.88,
-      "updated_at": "2026-12-09T01:34:48Z",
+      "updated_at": "2026-12-09T14:02:11Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "MSFT"
     },
     "ASML.US": {
       "price": 1329.57,
-      "updated_at": "2026-12-09T01:34:49Z",
+      "updated_at": "2026-12-09T14:02:12Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "ASML"
     },
     "AVGO.US": {
       "price": 312.04,
-      "updated_at": "2026-12-09T01:34:50Z",
+      "updated_at": "2026-12-09T14:02:13Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "AVGO"
     },
     "GOOGL.US": {
       "price": 284.55,
-      "updated_at": "2026-12-09T01:34:50Z",
+      "updated_at": "2026-12-09T14:02:14Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "GOOGL"
     },
     "AMZN.US": {
       "price": 259.43,
-      "updated_at": "2026-12-09T01:34:51Z",
+      "updated_at": "2026-12-09T14:02:16Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "AMZN"
     },
     "META.US": {
       "price": 660.62,
-      "updated_at": "2026-12-09T01:34:52Z",
+      "updated_at": "2026-12-09T14:02:17Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "META"
     },
     "QQQ.US": {
       "price": 649.73,
-      "updated_at": "2026-12-09T01:34:53Z",
+      "updated_at": "2026-12-09T14:02:18Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "QQQ"
     },
     "TQQQ.US": {
       "price": 48.19,
-      "updated_at": "2026-12-09T01:34:54Z",
+      "updated_at": "2026-12-09T14:02:19Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "TQQQ"
     },
     "PLTR.US": {
       "price": 184.42,
-      "updated_at": "2026-12-09T01:34:54Z",
+      "updated_at": "2026-12-09T14:02:20Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "PLTR"
     },
     "COIN.US": {
       "price": 98.67,
-      "updated_at": "2026-12-09T01:34:55Z",
+      "updated_at": "2026-12-09T14:02:21Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "COIN"
     },
     "SMCI.US": {
       "price": 22.34,
-      "updated_at": "2026-12-09T01:34:57Z",
+      "updated_at": "2026-12-09T14:02:23Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "SMCI"
     },
     "ARM.US": {
       "price": 153.43,
-      "updated_at": "2026-12-09T01:34:58Z",
+      "updated_at": "2026-12-09T14:02:24Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "ARM"
     },
     "AMD.US": {
       "price": 418.96,
-      "updated_at": "2026-12-09T01:34:59Z",
+      "updated_at": "2026-12-09T14:02:25Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "AMD"
     },
     "ALAB.US": {
       "price": 181.2,
-      "updated_at": "2026-12-09T01:35:00Z",
+      "updated_at": "2026-12-09T14:02:26Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "ALAB"
     },
     "SOXL.US": {
       "price": 32.65,
-      "updated_at": "2026-12-09T01:35:00Z",
+      "updated_at": "2026-12-09T14:02:27Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "SOXL"
     },
     "SNOW.US": {
       "price": 298.28,
-      "updated_at": "2026-12-09T01:35:01Z",
+      "updated_at": "2026-12-09T14:02:28Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "SNOW"
     },
     "NET.US": {
       "price": 376.0,
-      "updated_at": "2026-12-09T01:35:02Z",
+      "updated_at": "2026-12-09T14:02:29Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "NET"
     },
     "MARA.US": {
       "price": 4.735,
-      "updated_at": "2026-12-09T01:35:03Z",
+      "updated_at": "2026-12-09T14:02:30Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "MARA"
     },
     "MSTR.US": {
       "price": 64.4,
-      "updated_at": "2026-12-09T01:35:04Z",
+      "updated_at": "2026-12-09T14:02:31Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "MSTR"
     },
     "SPY.US": {
       "price": 724.36,
-      "updated_at": "2026-12-09T01:35:07Z",
+      "updated_at": "2026-12-09T14:02:36Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "SPY"
     },
     "EWJV.US": {
       "price": 45.74,
-      "updated_at": "2026-12-09T01:35:04Z",
+      "updated_at": "2026-12-09T14:02:32Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "EWJV"
     },
     "ISF.UK": {
-      "price": 1069.8,
-      "updated_at": "2026-12-09T01:35:05Z",
+      "price": 1072.6,
+      "updated_at": "2026-12-09T14:02:33Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "ISF.L"
     },
     "SMEA.UK": {
-      "price": 8924.0,
-      "updated_at": "2026-12-09T01:35:06Z",
+      "price": 8914.0,
+      "updated_at": "2026-12-09T14:02:34Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "SMEA.L"
     },
     "AGG.US": {
       "price": 95.56,
-      "updated_at": "2026-12-09T01:35:07Z",
+      "updated_at": "2026-12-09T14:02:35Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "AGG"
     },
     "FXI.US": {
       "price": 31.37,
-      "updated_at": "2026-12-09T01:35:08Z",
+      "updated_at": "2026-12-09T14:02:37Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "FXI"
     },
     "VGT.US": {
       "price": 104.46,
-      "updated_at": "2026-12-09T01:35:09Z",
+      "updated_at": "2026-12-09T14:02:38Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "VGT"
     }
@@ -202,8 +202,8 @@
       "updated_at": "2026-01-05T21:44:13Z"
     },
     "USDGBP": {
-      "rate": 0.7682261657832066,
-      "updated_at": "2026-12-09T01:34:56Z",
+      "rate": 0.7659900421294522,
+      "updated_at": "2026-12-09T14:02:22Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "GBPUSD=X"
     }
