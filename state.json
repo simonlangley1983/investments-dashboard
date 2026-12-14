@@ -31,167 +31,167 @@
       "MSTR.US": 266.0160205647834
     }
   },
-  "last_run_utc": "2026-12-14T00:34:05Z",
+  "last_run_utc": "2026-12-14T15:07:56Z",
   "price_cache": {
     "NVDA.US": {
-      "price": 127.53,
-      "updated_at": "2026-12-14T00:34:05Z",
+      "price": 127.625,
+      "updated_at": "2026-12-14T15:07:56Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "NVDA"
     },
     "MSFT.US": {
-      "price": 439.91,
-      "updated_at": "2026-12-14T00:34:06Z",
+      "price": 439.505,
+      "updated_at": "2026-12-14T15:07:57Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "MSFT"
     },
     "ASML.US": {
-      "price": 1313.11,
-      "updated_at": "2026-12-14T00:34:07Z",
+      "price": 1321.33,
+      "updated_at": "2026-12-14T15:07:59Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "ASML"
     },
     "AVGO.US": {
-      "price": 350.8,
-      "updated_at": "2026-12-14T00:34:08Z",
+      "price": 359.735,
+      "updated_at": "2026-12-14T15:08:00Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "AVGO"
     },
     "GOOGL.US": {
-      "price": 268.85,
-      "updated_at": "2026-12-14T00:34:09Z",
+      "price": 273.085,
+      "updated_at": "2026-12-14T15:08:01Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "GOOGL"
     },
     "AMZN.US": {
-      "price": 252.39,
-      "updated_at": "2026-12-14T00:34:10Z",
+      "price": 256.16,
+      "updated_at": "2026-12-14T15:08:02Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "AMZN"
     },
     "META.US": {
-      "price": 687.34,
-      "updated_at": "2026-12-14T00:34:11Z",
+      "price": 685.855,
+      "updated_at": "2026-12-14T15:08:04Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "META"
     },
     "QQQ.US": {
-      "price": 640.57,
-      "updated_at": "2026-12-14T00:34:12Z",
+      "price": 647.695,
+      "updated_at": "2026-12-14T15:08:05Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "QQQ"
     },
     "TQQQ.US": {
-      "price": 45.92,
-      "updated_at": "2026-12-14T00:34:13Z",
+      "price": 47.44,
+      "updated_at": "2026-12-14T15:08:07Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "TQQQ"
     },
     "PLTR.US": {
-      "price": 179.83,
-      "updated_at": "2026-12-14T00:34:13Z",
+      "price": 180.115,
+      "updated_at": "2026-12-14T15:08:08Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "PLTR"
     },
     "COIN.US": {
-      "price": 97.53,
-      "updated_at": "2026-12-14T00:34:14Z",
+      "price": 97.275,
+      "updated_at": "2026-12-14T15:08:09Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "COIN"
     },
     "SMCI.US": {
-      "price": 21.58,
-      "updated_at": "2026-12-14T00:34:16Z",
+      "price": 21.97,
+      "updated_at": "2026-12-14T15:08:12Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "SMCI"
     },
     "ARM.US": {
-      "price": 156.95,
-      "updated_at": "2026-12-14T00:34:17Z",
+      "price": 160.81,
+      "updated_at": "2026-12-14T15:08:13Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "ARM"
     },
     "AMD.US": {
-      "price": 420.28,
-      "updated_at": "2026-12-14T00:34:17Z",
+      "price": 435.3,
+      "updated_at": "2026-12-14T15:08:15Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "AMD"
     },
     "ALAB.US": {
-      "price": 187.07,
-      "updated_at": "2026-12-14T00:34:18Z",
+      "price": 198.27,
+      "updated_at": "2026-12-14T15:08:16Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "ALAB"
     },
     "SOXL.US": {
-      "price": 33.73,
-      "updated_at": "2026-12-14T00:34:19Z",
+      "price": 35.701,
+      "updated_at": "2026-12-14T15:08:17Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "SOXL"
     },
     "SNOW.US": {
-      "price": 265.0,
-      "updated_at": "2026-12-14T00:34:20Z",
+      "price": 281.39,
+      "updated_at": "2026-12-14T15:08:19Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "SNOW"
     },
     "NET.US": {
-      "price": 309.43,
-      "updated_at": "2026-12-14T00:34:21Z",
+      "price": 328.98,
+      "updated_at": "2026-12-14T15:08:20Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "NET"
     },
     "MARA.US": {
-      "price": 4.64,
-      "updated_at": "2026-12-14T00:34:21Z",
+      "price": 4.61,
+      "updated_at": "2026-12-14T15:08:21Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "MARA"
     },
     "MSTR.US": {
-      "price": 60.16,
-      "updated_at": "2026-12-14T00:34:22Z",
+      "price": 61.435,
+      "updated_at": "2026-12-14T15:08:23Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "MSTR"
     },
     "SPY.US": {
-      "price": 705.29,
-      "updated_at": "2026-12-14T00:34:26Z",
+      "price": 710.38,
+      "updated_at": "2026-12-14T15:08:29Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "SPY"
     },
     "EWJV.US": {
-      "price": 44.48,
-      "updated_at": "2026-12-14T00:34:23Z",
+      "price": 44.46,
+      "updated_at": "2026-12-14T15:08:24Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "EWJV"
     },
     "ISF.UK": {
-      "price": 1054.4,
-      "updated_at": "2026-12-14T00:34:24Z",
+      "price": 1053.23,
+      "updated_at": "2026-12-14T15:08:25Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "ISF.L"
     },
     "SMEA.UK": {
-      "price": 8778.0,
-      "updated_at": "2026-12-14T00:34:24Z",
+      "price": 8790.0,
+      "updated_at": "2026-12-14T15:08:27Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "SMEA.L"
     },
     "AGG.US": {
-      "price": 96.19,
-      "updated_at": "2026-12-14T00:34:25Z",
+      "price": 96.225,
+      "updated_at": "2026-12-14T15:08:28Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "AGG"
     },
     "FXI.US": {
-      "price": 31.46,
-      "updated_at": "2026-12-14T00:34:26Z",
+      "price": 31.25,
+      "updated_at": "2026-12-14T15:08:31Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "FXI"
     },
     "VGT.US": {
-      "price": 101.63,
-      "updated_at": "2026-12-14T00:34:27Z",
+      "price": 103.0,
+      "updated_at": "2026-12-14T15:08:32Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "VGT"
     }
@@ -202,8 +202,8 @@
       "updated_at": "2026-01-05T21:44:13Z"
     },
     "USDGBP": {
-      "rate": 0.7741136398823347,
-      "updated_at": "2026-12-14T00:34:15Z",
+      "rate": 0.7770007770007771,
+      "updated_at": "2026-12-14T15:08:10Z",
       "source": "yahoo_chart_1d_1m",
       "yahoo_symbol": "GBPUSD=X"
     }
